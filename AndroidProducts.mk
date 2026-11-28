@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_Infinix-X652.mk
+    $(LOCAL_DIR)/omni_X652.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_Infinix-X652-user \
-    omni_Infinix-X652-userdebug \
-    omni_Infinix-X652-eng
+    omni_X652-user \
+    omni_X652-userdebug \
+    omni_X652-eng

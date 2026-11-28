@@ -8,7 +8,7 @@
 
 set -e
 
-DEVICE=Infinix-X652
+DEVICE=X652
 VENDOR=infinix
 
 # Load extract_utils and do some sanity checks

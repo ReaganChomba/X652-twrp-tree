@@ -1,4 +1,4 @@
-# Android device tree for Infinix Infinix X652 (Infinix-X652)
+# Android device tree for Infinix Infinix X652 (X652)
 
 ```
 #
