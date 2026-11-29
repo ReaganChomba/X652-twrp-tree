@@ -12,4 +12,5 @@ LOCAL_PATH := device/infinix/X652
 # so keep the HAL and its non-platform dependency in the recovery ramdisk.
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/root/vendor/lib64/hw/keystore.mt6765.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/lib64/hw/keystore.mt6765.so \
-    $(LOCAL_PATH)/recovery/root/vendor/lib64/libimsg_log.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/lib64/libimsg_log.so
+    $(LOCAL_PATH)/recovery/root/vendor/lib64/libimsg_log.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/lib64/libimsg_log.so \
+    $(LOCAL_PATH)/recovery/root/vendor/bin/teei_daemon:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/bin/teei_daemon
