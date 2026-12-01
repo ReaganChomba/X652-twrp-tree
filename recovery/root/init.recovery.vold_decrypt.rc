@@ -20,6 +20,15 @@ service teei_daemon /vendor/bin/teei_daemon \
     group system
 
 on fs
+    # teei_daemon is a vendor executable.  Its ELF interpreter is
+    # /system/bin/linker64 and its dependencies reside under /vendor/lib64.
+    # X652 uses system-as-root, so expose the image's /system directory at
+    # /system before starting the daemon or TWRP begins cryptfs.
+    mkdir /system_root
+    mount ext4 /dev/block/platform/bootdevice/by-name/system /system_root ro
+    mount none /system_root/system /system bind
+    mount ext4 /dev/block/platform/bootdevice/by-name/vendor /vendor ro
+
     chmod 0660 /dev/teei_client
     chown system system /dev/teei_client
     chmod 0660 /dev/teei_config
