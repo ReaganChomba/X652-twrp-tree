@@ -81,6 +81,10 @@ TARGET_BOARD_PLATFORM := mt6765
 BOARD_INCLUDE_RECOVERY_DTBO := true
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
+# Package device-specific init RC files and the vendor TEE payload into the
+# recovery ramdisk.  Without this, init imports a non-existent decrypt RC and
+# falls back to TWRP's software Keymaster implementation.
+TARGET_RECOVERY_DEVICE_DIRS += $(DEVICE_PATH)/recovery/root
 
 # Security patch level
 VENDOR_SECURITY_PATCH := 2021-08-01
